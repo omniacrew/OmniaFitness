@@ -1,0 +1,55 @@
+import type { Metadata } from "next";
+import Header from "@/components/Header";
+import BlendLogo from "@/components/BlendLogo";
+import BlendNav from "@/components/BlendNav";
+import Footer from "@/components/Footer";
+import Proximate from "@/components/variable-proximity/Proximate";
+import GoogleAdsLeadForm from "@/components/GoogleAdsLeadForm";
+
+export const metadata: Metadata = {
+  title: "Train with Omnia",
+  description:
+    "Training hard but stuck? Tell us where you're at. Omnia Fitness Collective, Denver.",
+  // Google Ads landing page: reached from ads only, not search or site links.
+  robots: { index: false, follow: false },
+};
+
+export default function GoogleAdsLandingPage() {
+  return (
+    <>
+      <main className="min-h-screen bg-white">
+        <BlendLogo />
+        <BlendNav />
+        <Header />
+        <section className="mx-auto grid max-w-5xl gap-10 px-6 pb-24 pt-32 md:grid-cols-2 md:gap-14 md:pt-40">
+          <div className="flex flex-col gap-6">
+            <h1 className="font-mono text-3xl font-normal tracking-tight text-black md:text-4xl">
+              <Proximate>training hard. still stuck?</Proximate>
+            </h1>
+            <p className="font-mono text-sm leading-relaxed text-black md:text-base">
+              You show up. You put in the work. But the numbers stopped moving
+              and your Hyrox time isn&apos;t getting faster. That&apos;s a
+              coaching problem, not an effort problem.
+            </p>
+            <p className="font-mono text-sm leading-relaxed text-black md:text-base">
+              [OFFER — not in source: what they get for signing up]
+            </p>
+            <p className="font-mono text-sm leading-relaxed text-black/70 md:text-base">
+              Denver. 901 S. Jason Street. Show up. Be real. Get strong.
+            </p>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/welcome-popup-training.png"
+              alt="Omnia members training during class"
+              className="hidden w-full rounded-xl border-2 border-black object-cover md:block"
+            />
+          </div>
+          <div>
+            <GoogleAdsLeadForm />
+          </div>
+        </section>
+      </main>
+      <Footer />
+    </>
+  );
+}

@@ -164,12 +164,13 @@ export async function subscribeProfileToList(
   profileId: string,
   email: string,
   phoneE164: string,
+  customSource = "Omnia website — contact form",
 ): Promise<{ ok: true } | { ok: false; status: number; body: unknown }> {
   const body = {
     data: {
       type: "profile-subscription-bulk-create-job",
       attributes: {
-        custom_source: "Omnia website — contact form",
+        custom_source: customSource,
         profiles: {
           data: [
             {
@@ -225,6 +226,8 @@ export async function syncIntroLeadToKlaviyo(input: {
   lastName: string;
   phoneE164: string;
   properties?: Record<string, string>;
+  /** Shown as the consent source on the profile in Klaviyo. */
+  customSource?: string;
 }): Promise<{ ok: true } | { ok: false; message: string }> {
   const { apiKey, listId } = input;
   const profilePayload = {
@@ -264,6 +267,7 @@ export async function syncIntroLeadToKlaviyo(input: {
     profileId,
     input.email,
     input.phoneE164,
+    input.customSource,
   );
   if (!sub.ok) {
     return {
