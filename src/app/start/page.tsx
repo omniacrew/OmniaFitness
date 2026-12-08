@@ -29,7 +29,7 @@ export default function GoogleAdsLandingPage() {
             <p className="font-mono text-sm leading-relaxed text-black md:text-base">
               Not getting high numbers on your lifts? Aerobic capacity still
               limited? Come train with us and let us help you hit your goals.
-              Whether strength, HYROX goals, etc - let us help you shape you into
+              Whether strength, HYROX goals, etc - let us help shape you into
               the athlete you want to be.
             </p>
             <p className="font-mono text-sm leading-relaxed text-black md:text-base">
