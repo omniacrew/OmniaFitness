@@ -28,11 +28,11 @@ export default function GoogleAdsLandingPage() {
             </h1>
             <p className="font-mono text-sm leading-relaxed text-black md:text-base">
               You show up. You put in the work. But the numbers stopped moving
-              and your Hyrox time isn&apos;t getting faster. That&apos;s a
-              coaching problem, not an effort problem.
+              and your Hyrox time isn&apos;t getting faster.
             </p>
             <p className="font-mono text-sm leading-relaxed text-black md:text-base">
-              [OFFER — not in source: what they get for signing up]
+              Interested in membership options? Drop your info and one of our
+              coaches will reach out within the next few hours.
             </p>
             <p className="font-mono text-sm leading-relaxed text-black/70 md:text-base">
               Denver. 901 S. Jason Street. Show up. Be real. Get strong.

@@ -107,7 +107,8 @@ export default function GoogleAdsLeadForm() {
           <Proximate>got it. talk soon.</Proximate>
         </h2>
         <p className="font-mono text-sm leading-relaxed text-black/75 md:text-base">
-          [FOLLOW-UP — not in source: who reaches out and how fast]
+          One of our coaches will reach out within the next few hours to walk
+          you through membership options.
         </p>
       </div>
     );
@@ -170,7 +171,7 @@ export default function GoogleAdsLeadForm() {
         disabled={disabled || !consent}
         className={modalSubmitClass}
       >
-        {submitStatus === "loading" ? "sending…" : "[BUTTON — depends on offer, not in source]"}
+        {submitStatus === "loading" ? "sending…" : "i'm interested"}
       </button>
     </form>
   );
