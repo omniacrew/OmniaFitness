@@ -27,15 +27,19 @@ export default function GoogleAdsLandingPage() {
               <Proximate>training hard. still stuck?</Proximate>
             </h1>
             <p className="font-mono text-sm leading-relaxed text-black md:text-base">
-              You show up. You put in the work. But the numbers stopped moving
-              and your Hyrox time isn&apos;t getting faster.
+              Not getting high numbers on your lifts? Aerobic capacity still
+              limited? Come train with us and let us help you hit your goals.
+              Whether strength, HYROX goals, etc - let us help you shape you into
+              the athlete you want to be.
             </p>
             <p className="font-mono text-sm leading-relaxed text-black md:text-base">
               Interested in membership options? Drop your info and one of our
               coaches will reach out within the next few hours.
             </p>
             <p className="font-mono text-sm leading-relaxed text-black/70 md:text-base">
-              Denver. 901 S. Jason Street. Show up. Be real. Get strong.
+              Denver. 901 S. Jason Street.
+              <br />
+              Show up. Be real. Get strong.
             </p>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
