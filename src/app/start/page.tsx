@@ -50,6 +50,13 @@ export default function GoogleAdsLandingPage() {
           </div>
           <div>
             <GoogleAdsLeadForm />
+            {/* Phones: the photo sits under the form so the form stays near the top. */}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/welcome-popup-training.png"
+              alt="Omnia members training during class"
+              className="mt-8 block w-full rounded-xl border-2 border-black object-cover md:hidden"
+            />
           </div>
         </section>
       </main>
